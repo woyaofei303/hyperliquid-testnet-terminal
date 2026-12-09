@@ -39,7 +39,7 @@
     "qrcode.react": "^4.2.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "viem": "2.57.14"
+    "viem": "2.58.10"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.8",
